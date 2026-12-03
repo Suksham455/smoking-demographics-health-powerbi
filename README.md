@@ -18,23 +18,22 @@ This dashboard analyzes smoking patterns, demographic distributions, and key hea
 *(Replace the 4 card names and formulas below with the exact titles and calculations shown on your KPI cards)*
 * **Total Individuals / Records** = `COUNTROWS('Dataset')` (counts the total number of individuals in the selected filter context, totaling 10,000 overall).
 * **Smoker Count / Smoking Prevalence (%)** = `DIVIDE(COUNTROWS(FILTER('Dataset', 'Dataset'[Smoking_Status] = "Smoker")), COUNTROWS('Dataset'))` (measures the share of smokers out of total individuals).
-* **Average Health Indicator 1 (e.g., Average Age / BMI / Blood Pressure)** = `AVERAGE('Dataset'[Age Group])` (calculates the mean health metric across the filtered population).
-* **Average Health Indicator 2 (e.g., Cholesterol / Heart Rate / Risk Score)** = `AVERAGE('Dataset'[BP Category])` (tracks the secondary clinical indicator across smoking and demographic segments).
+* **Average Health Indicator 1** = `AVERAGE('Dataset'[Age Group])` (calculates the mean health metric across the filtered population).
+* **Average Health Indicator 2** = `AVERAGE('Dataset'[BP Category])` (tracks the secondary clinical indicator across smoking and demographic segments).
 
 ## 5. Dashboard preview
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Dashboard.png)
 
 ## 6. Key findings
-*(Replace the placeholder numbers below with the exact figures visible on your charts and KPI cards)*
-1. **Overall Population & Smoking Split:** Out of **10,000** total records, **([3015] individuals)** are smokers compared to **[4263]** non-smokers, establishing the baseline risk exposure across the sample.
-2. **Regional Concentration:** The **[Top Region]** region records the highest share of smokers at **[32.19%]**, whereas **[Lowest Region]** shows the lowest rate at **[29.07%]**, pointing to clear geographic disparities.
-3. **Gender & Demographic Differences:** **[Male,Female]** accounts for **[30.26%]** of total smokers compared to **[24.34%]** for **[Other Gender Group]**, showing a notable demographic gap in smoking habits.
-4. **Health Indicator Impact:** Smokers exhibit higher average **[Health Indicator, e.g., blood pressure]** (**[209.30]**) than non-smokers (**[197.05]**), reinforcing the link between smoking status and elevated health risk markers.
+1. **Overall Population & Smoking Split:** Out of **10,000** total records, **(3015 individuals)** are smokers compared to **4263** non-smokers, establishing the baseline risk exposure across the sample.
+2. **Regional Concentration:** The **North** region records the highest share of smokers at **32.19%**, whereas **South** shows the lowest rate at **29.07%**, pointing to clear geographic disparities.
+3. **Gender & Demographic Differences:** **Male,Female** accounts for **30.26%** of total smokers compared to **24.34%** for **Other Gender Group**, showing a notable demographic gap in smoking habits.
+4. **Health Indicator Impact:** Smokers exhibit higher average **Health Indicator, e.g., blood pressure** (**209.30**) than non-smokers (**197.05**), reinforcing the link between smoking status and elevated health risk markers.
 
 ## 7. Recommendations
-1. **Target High-Prevalence Regions:** Focus preventive awareness campaigns and screening resources on **[Top Region]**, which leads all regions in smoking prevalence, to maximize public health impact.
-2. **Design Demographic-Specific Cessation Programs:** Tailor cessation outreach and counseling toward **[Highest-Risk Gender / Age Group]**, where smoking concentration is highest.
-3. **Prioritize Preventive Health Monitoring for Smokers:** Introduce routine screening for **[Elevated Health Indicator]** among active smokers, as their average readings (**[17.11]**) consistently exceed non-smoker benchmarks (**[4263]**).
+1. **Target High-Prevalence Regions:** Focus preventive awareness campaigns and screening resources on **North**, which leads all regions in smoking prevalence, to maximize public health impact.
+2. **Design Demographic-Specific Cessation Programs:** Tailor cessation outreach and counseling toward **Highest-Risk Gender / Age Group**, where smoking concentration is highest.
+3. **Prioritize Preventive Health Monitoring for Smokers:** Introduce routine screening for **Elevated Health Indicator** among active smokers, as their average readings (**17.11**) consistently exceed non-smoker benchmarks (**4263**).
 
 ## 8. How to use the dashboard
 * **Interactive Slicers:** Use the **Region** and **Gender** slicers to filter all KPI cards and charts simultaneously across pages. Select multiple options using `Ctrl + Click`, or click the eraser icon on a slicer header to reset filters.
